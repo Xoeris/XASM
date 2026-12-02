@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Xoeris" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
+
+

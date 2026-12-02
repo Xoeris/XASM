@@ -1,0 +1,11 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        XOERIS — THE GENESIS FRAMEWORK                        ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Xoeris is the foundational framework for the Elarion ecosystem, providing
+the primary runtime and system-level orchestration.
+
+────────────────────────────────────────────────────────────────────────────────
+■ CORE ARCHITECTURE (xasm.core)
+────────────────────────────────────────────────────────────────────────────────
+• Xoeris.java - The central entry point and orchestrator.

@@ -1,0 +1,17 @@
+[XTF]
+
+format: XTF
+type: ignore
+
+build/
+.gradle/
+.idea/
+
+*.apk
+*.aab
+*.iml
+
+local.properties
+
+backups/
+docs/

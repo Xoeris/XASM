@@ -1,0 +1,26 @@
+[XTF]
+
+# Xoeris Text Format
+# Library Configuration
+
+format: XTF
+type: library
+
+name: XESC
+
+signature: xesc-official-library
+
+framework_root: framework
+
+java_source: framework/xesc
+resource_source: framework/res
+assets_source: framework/assets
+
+manifest_source: framework/AndroidManifest.xml
+gradle_source: framework/build.gradle
+
+backup_root: backups
+
+sync_enabled: true
+smart_sync: true
+auto_backup: true
